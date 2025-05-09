@@ -284,18 +284,22 @@ class tx_mkmailer_services_Mail extends AbstractService
     ) {
         if ($job->getCCs()) {
             $ccs = [];
+            $ccsString = '';
             foreach ($job->getCCs() as $addr) {
                 $ccs[] = $addr->getAddress();
             }
-            $ccs = implode(',', $ccs);
+
+            $ccsString = implode(',', $ccs);
         }
 
+        $bccs = [];
+        $bccsString = '';
         if ($job->getBCCs()) {
-            $bccs = [];
             foreach ($job->getBCCs() as $addr) {
                 $bccs[] = $addr->getAddress();
             }
-            $bccs = implode(',', $bccs);
+
+            $bccsString = implode(',', $bccs);
         }
 
         $from = $job->getFrom();
