@@ -1,0 +1,25 @@
+includes:
+    - phpstan-baseline.neon
+parameters:
+    level: 1
+    bootstrapFiles:
+        - "%currentWorkingDirectory%/.Build/vendor/autoload.php"
+    paths:
+        - %currentWorkingDirectory%/actions
+        - %currentWorkingDirectory%/Classes
+        - %currentWorkingDirectory%/demo
+        - %currentWorkingDirectory%/exceptions
+        - %currentWorkingDirectory%/mail
+        - %currentWorkingDirectory%/mod1
+        - %currentWorkingDirectory%/models
+        - %currentWorkingDirectory%/receiver
+        - %currentWorkingDirectory%/scheduler
+        - %currentWorkingDirectory%/services
+        - %currentWorkingDirectory%/tests
+        - %currentWorkingDirectory%/util
+        - %currentWorkingDirectory%/ext_localconf.php
+        - %currentWorkingDirectory%/ext_tables.php
+        - %currentWorkingDirectory%/ext_emconf.php
+    reportUnmatchedIgnoredErrors: false
+    ignoreErrors:
+        - '#Undefined variable: \$_EXTKEY#'
