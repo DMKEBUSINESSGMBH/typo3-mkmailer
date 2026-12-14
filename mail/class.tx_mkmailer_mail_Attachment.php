@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /*
  * Copyright notice
  *
@@ -33,7 +35,7 @@
  */
 class tx_mkmailer_mail_Attachment implements tx_mkmailer_mail_IAttachment
 {
-    private int $type = tx_mkmailer_mail_IAttachment::TYPE_ATTACHMENT;
+    private int $type;
 
     /**
      * @var string

@@ -92,10 +92,8 @@ class tx_mkmailer_mail_Factory
      * Find the mimeType of a file ord its content.
      *
      * @param string $absPathOrContent
-     *
-     * @return string
      */
-    protected static function getFileInfoMimeType($absPathOrContent)
+    protected static function getFileInfoMimeType($absPathOrContent): string
     {
         $finfo = new finfo(FILEINFO_MIME_TYPE);
 

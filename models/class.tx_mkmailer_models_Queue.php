@@ -106,9 +106,6 @@ class tx_mkmailer_models_Queue extends BaseModel
         return $ret;
     }
 
-    /**
-     * @return number
-     */
     public function getMailCount(): int
     {
         return intval($this->getRecord()['mailcount']);

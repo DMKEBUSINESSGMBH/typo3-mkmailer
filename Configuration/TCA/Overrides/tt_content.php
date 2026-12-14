@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 /*
  * Copyright notice
  *
@@ -30,7 +32,7 @@ if (!defined('TYPO3')) {
 }
 
 TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addPlugin(
-    ['LLL:EXT:mkmailer/Resources/Private/Language/locallang_db.xlf:plugin.mkmailer.label', 'tx_mkmailer'],
+    new TYPO3\CMS\Core\Schema\Struct\SelectItem(type: 'select', label: 'LLL:EXT:mkmailer/Resources/Private/Language/locallang_db.xlf:plugin.mkmailer.label', value: 'tx_mkmailer'),
     TYPO3\CMS\Extbase\Utility\ExtensionUtility::PLUGIN_TYPE_CONTENT_ELEMENT,
     'mkmailer'
 );

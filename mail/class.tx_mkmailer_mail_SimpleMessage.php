@@ -61,7 +61,7 @@ class tx_mkmailer_mail_SimpleMessage implements tx_mkmailer_mail_IMessage
      */
     public function __construct($options = [])
     {
-        if (!($options && count($options))) {
+        if (!$options || !count($options)) {
             // Defaults setzen
             $options = self::getDefaultOptions();
         }
